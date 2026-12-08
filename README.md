@@ -1,18 +1,13 @@
-# AI 短剧学外语
+# 下一句 · 互动英语短剧
 
-**Interactive English Drama** · 在一幕短剧里选一句英语，看看故事怎么往下走。
+**Your Next Line**　在故事里练英语。你选的下一句台词，决定这一幕怎么演。
 
-![AI 短剧学外语主题插画](cover.jpg)
+![下一句项目概念插画](cover.jpg)
 
-## 作品
+失物招领处，柜台上摆着两只包。工作人员问 “Which bag is yours?” 你可以描述自己的包，也可以先问能不能看看里面。每个选择都给了你一个开口的理由。
 
-场景给台词一个具体目的。失物招领处的两只包，就是封面里那句 “Which bag is yours?” 的来由。
-
-## 当前进展
-
-MVP 开发中。封面展示的是示例场景。
-实现代码在私有仓库维护。
+**项目进展**　MVP 开发中。失物招领是作品展示用的剧情示例。源码私有。
 
 封面为项目定制的 AI 插画。
 
-[陈立帆 · WhiteSailLabs](https://github.com/WhiteSailLabs)
+[陈立帆的其他作品 ↗](https://github.com/WhiteSailLabs)
